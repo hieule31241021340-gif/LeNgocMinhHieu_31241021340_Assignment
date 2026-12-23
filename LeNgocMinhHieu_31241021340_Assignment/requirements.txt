@@ -1,2 +1,0 @@
-#buổi 6 em có sử dung thư viện này ạ
-nbformat==5.10.4
